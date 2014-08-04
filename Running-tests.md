@@ -1,6 +1,6 @@
 The package comes with a few test scripts, which can be used to verify that the installation is working correctly. All tests are in directory "instans/tests".
 
-# Syntax tests (SPARQL Compliance Test Set)
+## Syntax tests (SPARQL Compliance Test Set)
 
 Tests INSTANS against the SPARQL test set available from [http://www.w3.org/2009/sparql/docs/tests/](http://www.w3.org/2009/sparql/docs/tests/). Run from ".../instans/tests" with
 
@@ -10,7 +10,13 @@ The results are written to the "syntax-test-results" subdirectory and HTML-forma
 
 _Note: The current testing procedure cannot identify tests, which have been "removed" late in the process. Therefore the compilation of results also includes tests, which are no longer compliant with the latest syntax._
 
-# Aggregate Library
+## Issue tests
+
+This test set goes through the issues reported in github and checks that the corrections are still valid. Run from ".../instans/tests" with
+
+`$ make issue-tests`
+
+## Aggregate Library
 
 Some examples for computing aggregate values (sum, average, min, max) over time windows are available in directory "instans/tests/input/aggr-window". A test can be run by entering:
 
@@ -30,7 +36,7 @@ Additionally the same folder contains a sample of using the SPARQL built-in AVER
 
 `$ instans -r aggr-builtin.rq -t aggr-builtin.ttl`
 
-# Close Friends (a.k.a Friends Nearby)
+## Close Friends (a.k.a Friends Nearby)
 
 This case is described in:
 Rinne, M., Abdullah, H., Törmä, S., Nuutila, E.: Processing Heterogeneous RDF Events with Standing SPARQL Update Rules. In: Meersman, R., Dillon, T. (eds.) OTM 2012 Conferences, Part II. pp. 793–802. Springer-Verlag (2012)
