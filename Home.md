@@ -2,7 +2,7 @@
 
 [INSTANS](http://instans.org) is an incremental SPARQL query engine based on the Rete algorithm, targeted to be a flexible event processing agent.
 
-Developed and tested on OS X. Has also been successfully installed on Linux.
+Developed and tested on OS X. Also successfully installed on Linux, but not fully supported by current installation scripts.
 
 * [Installation](https://github.com/aaltodsg/instans/wiki/Installation)
 * [Command-line use](https://github.com/aaltodsg/instans/wiki/Using-INSTANS-from-the-Command-Line)
