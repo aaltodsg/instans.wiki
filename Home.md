@@ -8,4 +8,4 @@ Developed and tested on OS X. Also successfully installed on Linux, but not full
 * [Command-line use](https://github.com/aaltodsg/instans/wiki/Using-INSTANS-from-the-Command-Line)
 * [SBCL command line use](https://github.com/aaltodsg/instans/wiki/SBCL-command-line-use)
 * INSTANS with Emacs and Slime (TBA)
-* Working with INSTANS
+* [Working with INSTANS](https://github.com/aaltodsg/instans/wiki/Working-with-INSTANS)
