@@ -1,11 +1,11 @@
-# Arbitrary length path matching
+## Arbitrary length path matching
 
 The asterisk (*) and plus (+) operators in paths are not implemented. 
 
-# ASK, DESCRIBE Queries
+## ASK, DESCRIBE Queries
 
 SELECT and CONSTRUCT currently available
 
-# SERVICE
+## SERVICE
 
 No service query support yet.
