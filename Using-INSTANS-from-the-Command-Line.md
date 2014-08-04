@@ -58,10 +58,10 @@ Options are of form '-o', '-o PARAM', or '--option=PARAM'.
 
 # Miscellaneous debugging and testing options:
 
---warn-on-errors=BOOL: If true, prints warnings, when FILTER or BIND evaluation causes an error. If false (the default), produces no output.
---verbose=SITUATIONS: Print lots of information based on a comma-separated list of situations. Currently the possible states are "parser", which prints information on the generated SPARQL, TriG, Turtle, N-Quads, and N-Triples parsers, "parse-operations", which prints operations of the parser, and "token", which prints the recognized input tokens.
---rete-html=FILE: Create an HTML page about the Rete network. The HTML page contains the SPARQL query, a picture of the generate Rete network and other useful information.
---name=NAME, -n NAME: Use NAME as the name of the system. The name of system is used in generating various outputs and names during the execution of INSTANS, but the name does not bear any actual semantics.
---report=KINDS: The kinds of rules you want to get reported; a ':' separated list of  (select|construct|modify|all|rete-add|rete-remove|queue|rdf-operations|memoryN). Here memoryN means a string like 'memory100' having an integer after 'memory'. This means that the interval of reporting is 100 rounds of execution.
---prefix-encoding=BOOL: If true, use known prefixes when printing IRIs. If false (the default), print IRIs as such.
---time=FILE: Output timing information to FILE. Use '-' for standard output.
+* --warn-on-errors=BOOL: If true, prints warnings, when FILTER or BIND evaluation causes an error. If false (the default), produces no output.
+* --verbose=SITUATIONS: Print lots of information based on a comma-separated list of situations. Currently the possible states are "parser", which prints information on the generated SPARQL, TriG, Turtle, N-Quads, and N-Triples parsers, "parse-operations", which prints operations of the parser, and "token", which prints the recognized input tokens.
+* --rete-html=FILE: Create an HTML page about the Rete network. The HTML page contains the SPARQL query, a picture of the generate Rete network and other useful information.
+* --name=NAME, -n NAME: Use NAME as the name of the system. The name of system is used in generating various outputs and names during the execution of INSTANS, but the name does not bear any actual semantics.
+* --report=KINDS: The kinds of rules you want to get reported; a ':' separated list of  (select|construct|modify|all|rete-add|rete-remove|queue|rdf-operations|memoryN). Here memoryN means a string like 'memory100' having an integer after 'memory'. This means that the interval of reporting is 100 rounds of execution.
+* --prefix-encoding=BOOL: If true, use known prefixes when printing IRIs. If false (the default), print IRIs as such.
+* --time=FILE: Output timing information to FILE. Use '-' for standard output.
