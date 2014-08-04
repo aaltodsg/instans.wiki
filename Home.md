@@ -5,7 +5,7 @@
 Developed and tested on OS X. Has also been successfully installed on Linux.
 
 * [Installation](https://github.com/aaltodsg/instans/wiki/Installation)
-* Command-line use
+* [Command-line use](https://github.com/aaltodsg/instans/wiki/Using-INSTANS-from-the-Command-Line)
 * SBCL command-line use (TBA)
 * INSTANS with Emacs and Slime (TBA)
 * Working with INSTANS
