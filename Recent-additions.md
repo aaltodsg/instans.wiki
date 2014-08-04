@@ -1,21 +1,21 @@
-# SELECT DISTINCT
+## SELECT DISTINCT
 
 Added in June 2014.
 
-# --time command line option
+## --time command line option
 
 Added 7.6.2014.  The new --time command line options allows to measure execution time. Insert "--time 0" as the first parameter on the command line to show (starting from zero) the execution time of all the steps from the command line. Seems to be in seconds.
 
-# CONSTRUCT extended to produce TriG output
+## CONSTRUCT extended to produce TriG output
 
 Implemented 7.6.2014. This is not yet included in SPARQL specifications, but with a similar syntax as INSERT, CONSTRUCT can now produce TriG output.
 
 There may later be a "strict" flag added to issue either a warning or an error based on this. However, there is currently no other practical mechanism in SPARQL to produce TriG output.
 
-# CONSTRUCT queries
+## CONSTRUCT queries
 
 Added 6.6.2014.
 
-# All :nt, :nq, :turtle and :trig tests passed
+## All :nt, :nq, :turtle and :trig tests passed
 
 6.6.2014
