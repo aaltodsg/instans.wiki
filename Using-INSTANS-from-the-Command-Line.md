@@ -14,8 +14,8 @@ Options are of form '-o', '-o PARAM', or '--option=PARAM'.
 * --file=FILE, -f FILE                Read options from FILE.
 
 # Input options:
-* --rules=RULES, -r RULES: Load SPARQL rules from a file or an URL.
-* --input=INPUT, -i INPUT, -t INPUT: Read RDF from a file or an URL. The suffix of INPUT is used to determine the type of the input. The recognized file formats are TriG (type '.trig'), Turtle (type '.ttl' or '.turtle'), N-Triples (type '.nt' or '.n-triples'), and N-Quads (type '.nt' or '.n-quads'). If INPUT does not have a file type, use the type specific input options below.
+* --rules=RULES, -r RULES: Load SPARQL rules from a file or a URL.
+* --input=INPUT, -i INPUT, -t INPUT: Read RDF from a file or a URL. The suffix of INPUT is used to determine the type of the input. The recognized file formats are TriG (type '.trig'), Turtle (type '.ttl' or '.turtle'), N-Triples (type '.nt' or '.n-triples'), and N-Quads (type '.nt' or '.n-quads'). If INPUT does not have a file type, use the type specific input options below.
 * --input-trig=INPUT: Read RDF in TriG format from INPUT. The '--input-<type>' options take a parameter INPUT, which can be a real file, a pseudo file like /dev/stdint, or a URI. The content format should be of the specified type, e.g., for '--input-ttl' INPUT should contain TriG format input. Even if INPUT is a file with a specific type, the type is not considered when parsing the file.
 * --input-turtle=INPUT: Read RDF in Turtle format from INPUT.
 * --input-ttl=INPUT                   
@@ -24,7 +24,7 @@ Options are of form '-o', '-o PARAM', or '--option=PARAM'.
 * --input-nt=INPUT: Read RDF in N-Triples format from INPUT.
 * --input-n-triples=INPUT             
 * --base=URL, -b URL: Use URL as the base.
-* --directory=DIR, -d DIR: Use DIR as the prefix for file lookup. You can use a file or an URL as DIR.
+* --directory=DIR, -d DIR: Use DIR as the prefix for file lookup. You can use a file or a URL as DIR.
 * --graph=URL, -g URL: Use URL as the graph.
 
 # Output options:
