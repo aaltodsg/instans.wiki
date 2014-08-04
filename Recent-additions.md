@@ -1,3 +1,7 @@
+# SELECT DISTINCT
+
+Added in June 2014.
+
 # --time command line option
 
 Added 7.6.2014.  The new --time command line options allows to measure execution time. Insert "--time 0" as the first parameter on the command line to show (starting from zero) the execution time of all the steps from the command line. Seems to be in seconds.
