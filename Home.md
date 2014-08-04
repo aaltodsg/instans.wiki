@@ -7,5 +7,5 @@ Developed and tested on OS X. Has also been successfully installed on Linux.
 Installation
 Command-line use
 SBCL command-line use (TBA)
-INSTNS with Emacs and Slime (TBA)
+INSTANS with Emacs and Slime (TBA)
 Working with INSTANS
