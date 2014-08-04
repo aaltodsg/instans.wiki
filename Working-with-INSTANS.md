@@ -1,12 +1,11 @@
+[Running tests](https://github.com/aaltodsg/instans/wiki/Running-tests)
 
-Running tests
+[Memory management](https://github.com/aaltodsg/instans/wiki/Memory-Management)
 
-Memory management
+[Variable scope](https://github.com/aaltodsg/instans/wiki/Variable-scope)
 
-Variable scope
+[Recent additions](https://github.com/aaltodsg/instans/wiki/Recent-additions)
 
-Recently added
+[Not implemented yet](https://github.com/aaltodsg/instans/wiki/Not-implemented-yet)
 
-Not implemented yet
-
-Changes from INSTANS 0.1 & 0.2
+[Changes from INSTANS 0.1 & 0.2](https://github.com/aaltodsg/instans/wiki/Changes-from-INSTANS-0.1-&-0.2)
