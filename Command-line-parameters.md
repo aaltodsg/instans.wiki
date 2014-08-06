@@ -14,8 +14,8 @@ Options are of form '-o', '-o PARAM', or '--option=PARAM'.
 * --file=FILE, -f FILE                Read options from FILE.
 
 # Input options:
-* --rules=RULES, -r RULES: Load SPARQL rules from a file or a URL.
-* --input=INPUT, -i INPUT, -t INPUT: Read RDF from a file or a URL. The suffix of INPUT is used to determine the type of the input. The recognized file formats are TriG (type '.trig'), Turtle (type '.ttl' or '.turtle'), N-Triples (type '.nt' or '.n-triples'), and N-Quads (type '.nt' or '.n-quads'). If INPUT does not have a file type, use the type specific input options below.
+* --rules=RULES, -r RULES: Load [SPARQL rules from a file](https://github.com/aaltodsg/instans/wiki/SPARQL-file-format) or a URL.
+* --input=INPUT, -i INPUT, -t INPUT: Read [RDF from a file](https://github.com/aaltodsg/instans/wiki/RDF-file-formats) or a URL. The suffix of INPUT is used to determine the type of the input. The recognized file formats are TriG (type '.trig'), Turtle (type '.ttl' or '.turtle'), N-Triples (type '.nt' or '.n-triples'), and N-Quads (type '.nt' or '.n-quads'). If INPUT does not have a file type, use the type specific input options below.
 * --input-trig=INPUT: Read RDF in TriG format from INPUT. The '--input-<type>' options take a parameter INPUT, which can be a real file, a pseudo file like /dev/stdint, or a URI. The content format should be of the specified type, e.g., for '--input-ttl' INPUT should contain TriG format input. Even if INPUT is a file with a specific type, the type is not considered when parsing the file.
 * --input-turtle=INPUT: Read RDF in Turtle format from INPUT.
 * --input-ttl=INPUT                   
@@ -29,7 +29,7 @@ Options are of form '-o', '-o PARAM', or '--option=PARAM'.
 
 # Output options:
 
-* --select-output=FILE: Write SELECT results to FILE. Output is based on the file name suffix.
+* --select-output=FILE: Write SELECT results to FILE. Output is based on the [file name suffix](https://github.com/aaltodsg/instans/wiki/RDF-file-formats).
 * --select-output-csv=OUTPUT: Write SELECT results as CSV to OUTPUT.
 * --construct-output=FILE: Write CONSTRUCT results to FILE. Output format is based on the file name suffix.
 * --construct-output-trig=OUTPUT: Write CONSTRUCT results as TriG to OUTPUT.
@@ -44,9 +44,8 @@ Options are of form '-o', '-o PARAM', or '--option=PARAM'.
 
 * --execute, -e: Changes the execution mode to immediate execution (the default). In the immediate execution mode RDF input is processed immediately after each input parameter. If the mode was delayed execution, INSTANS processes the input parameters that have been read after the mode was changed from immediate to delayed execution.
 * --noexecute: Changes the execution mode to delayed execution. In delayed execution mode the input parameters are not processed after read. Instead, INSTANS waits until the mode is switched back to immediate execution and only then processes these input parameters.
-* --rdf-input-unit=UNIT: Read RDF input in units of "triple", "block", or "document". "Triple" means that the input is read and processed one triple (or quad in TriG or N-Quads input) at a time. In N-Triples and N-Quads "block" has the same meaning as "triple". In TriG it means that the input is read and processed based on the grammar rule [2g] of the TriG grammar, and in Turtle it means that the input is read and processed based on the grammar rule [6] of the Turtle grammar. The default is "block".
-* --rdf-operations=LIST: Apply a colon separated list of operations to the unit of RDF input. Operations are "add", "remove", "flush", "execute", "execute-first", "execute-snapshot", "execute-repeat-first", and "execute-repeat-snapshot". The last four operations use the specified execution policy. "First" means to execute only the first rule instance in the queue, "snapshot" to execute the the instances currently in the
-*  queue, but not the new instances that are added to the queue during these instances. "Repeat" before "first" or "snapshot" means to execute the system using that policy until the queue is empty. Operation "execute" is the a synonym to "execute-repeat-first". Operation "flush" flushes all pending output. You can use "event" as a shorthand form "add:execute:remove:execute". The default operations list is "add:execute".
+* --rdf-input-unit=UNIT: Read RDF input in units of "triple", "block", or "document". "Triple" means that the input is read and processed one triple (or quad in TriG or N-Quads input) at a time. In N-Triples and N-Quads "block" has the same meaning as "triple". In TriG it means that the input is read and processed based on the grammar rule [[2g](http://www.w3.org/TR/trig/#sec-grammar)] of the TriG grammar, and in Turtle it means that the input is read and processed based on the grammar rule [[6](http://www.w3.org/TR/turtle/#sec-grammar)] of the Turtle grammar. The default is "block". _MJR Note: How is "document" processed?_
+* --[rdf-operations](https://github.com/aaltodsg/instans/wiki/RDF-operations)=LIST: Apply a colon separated list of operations to the unit of RDF input. Operations are "add", "remove", "flush", "execute", "execute-first", "execute-snapshot", "execute-repeat-first", and "execute-repeat-snapshot". The last four operations use the specified execution policy. "First" means to execute only the first rule instance in the queue, "snapshot" to execute the instances currently in the queue, but not the new instances that are added to the queue during these instances. "Repeat" before "first" or "snapshot" means to execute the system using that policy until the queue is empty. Operation "execute" is the a synonym to "execute-repeat-first". Operation "flush" flushes all pending output. You can use "event" as a shorthand form "add:execute:remove:execute". The default operations list is "add:execute".
 * --allow-rule-instance-removal=BOOL:  If true (the default), adding or removing RDF input removes rule instances that have not been executed yet from the rule instance queue, if they cease to be satisfied; if false, rule instances are not removed from the queue even when they cease to be satisfied when adding or removing RDF input.
 
 # Combos:
