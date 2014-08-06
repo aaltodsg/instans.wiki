@@ -11,4 +11,4 @@ INSTANS supports a number of different execution policies, which can be applied 
 
 Default: "add:execute"
 
-MJR Note: This could be updated with some explanation of add, remove and execute as well as some meaningful combinations of the parameters and their intended uses.
+_MJR Note: This could be updated with some explanation of add, remove and execute as well as some meaningful combinations of the parameters and their intended uses. It would also be good to explain "the queue" in a bit more detail._
