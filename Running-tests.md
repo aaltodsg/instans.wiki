@@ -8,7 +8,9 @@ Tests INSTANS against the SPARQL test set available from [http://www.w3.org/2009
 
 The results are written to the "syntax-test-results" subdirectory and HTML-formatted in "index.html".
 
-_Note: The current testing procedure cannot identify tests, which have been "removed" late in the process. Therefore the compilation of results also includes tests, which are no longer compliant with the latest syntax._
+_Note1: The current testing procedure cannot identify tests, which have been "removed" late in the process. Therefore the compilation of results also includes tests, which are no longer compliant with the latest syntax._
+
+_Note2: Currently not working in Linux._
 
 ## Issue tests
 
@@ -51,3 +53,5 @@ At the time of writing the reports the tests were executed with INSTANS v. 0.1 a
 2) With 1000 location events: `$ make fnb1000`
 
 The query results are compared with an earlier execution and the success or failure (based on similarity) is reported.
+
+_Note: These tests are currently run with `$ make fnb-tests` . They are fairly verbose and complain about not being able to move the result files. Be warned._
