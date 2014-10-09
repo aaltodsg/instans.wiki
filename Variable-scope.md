@@ -1,4 +1,4 @@
-This is not specific to INSTANS, but the definition on SPARQL specifications is unclear enough to get partially different behaviour out of all three INSTANS, Jena and Sesame at the time of writing, so it seems logical to write this down: Whether variables in- and outside of a FILTER (NOT) EXISTS and GRAPH clauses are same, depends on the order of the arguments. Using data:
+This is not specific to INSTANS, but the definition on SPARQL specifications is unclear enough to get partially different behaviour out of all three implementations of INSTANS, Jena and Sesame at the time of writing, so it seems logical to write this down: Whether variables in- and outside of a FILTER (NOT) EXISTS and GRAPH clauses are same, depends on the order of the arguments. Using data:
 
 @prefix : <http://instans.org/> .
 
