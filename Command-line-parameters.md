@@ -2,7 +2,7 @@ INSTANS executable can be found in directory `instans/bin`. Use the command:
 
 `$ instans [ parameters ]`
 
-to run INSTANS on command line. Parameter order is significant: Many switch-type parameters are applied to the following command line parameters, until changed or overridden by another parameter. Running `instans` with no arguments prints the following list:
+to run INSTANS on command line. Parameter order is significant: Many switch-type parameters are applied to the following command line parameters, until changed or overridden by another parameter. Running `instans` with no arguments prints the current list of options.
 
 Usage: instans { option }
 
