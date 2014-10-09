@@ -8,7 +8,7 @@ _Mac OS X:_ SBCL is available on [Brew](http://brew.sh/). Once Brew is installed
 
 Brew is highly recommended for keeping up-to-date with future SBCL releases!
 
-_Linux:_ Ubuntu has sbcl included by default. For Ubuntu 12.04 it is v. 1.0.55.0.debian, i.e. too old for INSTANS. In Ubuntu 14.04 it is 1.1.14.debian, which should be fine. The version can be checked with:
+_Linux:_ Ubuntu has sbcl included by default. Ubuntu 12.04 has v. 1.0.55.0.debian, i.e. too old for INSTANS. Ubuntu 14.04 has 1.1.14.debian, which is fine. The version can be checked with:
 
 `$ sbcl --version`    (If you do accidentally start sbcl, `(quit)` exits)
 
@@ -16,11 +16,11 @@ Upgrading the sbcl can be done with apt-get. After checking that your package li
 
 `$ sudo apt-get upgrade sbcl`
 
-(Note: This will overwrite the older sbcl version - if you need both, please make the necessary arrangements.)
+(Note: This will overwrite an older sbcl version - if you need both, please make the necessary arrangements.)
 
-[ASDF](http://common-lisp.net/project/asdf/): Included in the latest SBCL:s. If using another platform you may need to install it separately.
+[ASDF](http://common-lisp.net/project/asdf/): Included in the latest SBCL:s, e.g. in the brew-installation for OS X explained above. If using another platform you may need to install it separately.
 
-_Linux:_ ASDF seems to be a separate module in the sbcl debian (e.g. Ubuntu) versions. To activate ASDF, start SBCL with
+_Linux:_ ASDF is a separate module in the sbcl debian (e.g. Ubuntu) versions. To activate ASDF, start SBCL with
 
 `$ sbcl`
 
@@ -28,7 +28,7 @@ Then load the module with:
 
 `* (require "asdf")`
 
-This line should return: ("ASDF"). Make sure it is the latest version by using asdf to load asdf:
+This line should return: ("ASDF"). Make sure it is the latest version by using asdf to load itself:
 
 `* (asdf:load-system :asdf)`
 
