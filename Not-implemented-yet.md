@@ -6,6 +6,3 @@ The asterisk (*) and plus (+) operators in paths are not implemented.
 
 SELECT and CONSTRUCT currently available
 
-## SERVICE
-
-No service query support yet.
