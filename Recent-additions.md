@@ -1,3 +1,7 @@
+## SERVICE
+
+[Federated query](http://www.w3.org/TR/2013/REC-sparql11-federated-query-20130321/) support added 30.11.2014.  
+
 ## SELECT DISTINCT
 
 Added in June 2014.
