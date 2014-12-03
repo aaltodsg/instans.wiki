@@ -1,3 +1,11 @@
+## Append and "print-prefix-encodings" command line options
+
+The following command line options were added to the documentation 3.12.2014:
+* select-output-append=FILE
+* select-output-srx=OUTPUT
+* construct-output-append=FILE
+* print-prefix-encodings=BOOL
+
 ## SERVICE
 
 [Federated query](http://www.w3.org/TR/2013/REC-sparql11-federated-query-20130321/) support added 30.11.2014.  
