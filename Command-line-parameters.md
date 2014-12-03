@@ -16,7 +16,7 @@ Options are of form '-o', '-o PARAM', or '--option=PARAM'.
 # Input options:
 * --rules=RULES, -r RULES: Load [SPARQL rules from a file](https://github.com/aaltodsg/instans/wiki/SPARQL-file-format) or a URL.
 * --input=INPUT, -i INPUT, -t INPUT: Read [RDF from a file](https://github.com/aaltodsg/instans/wiki/RDF-file-formats) or a URL. The suffix of INPUT is used to determine the type of the input. The recognized file formats are TriG (type '.trig'), Turtle (type '.ttl' or '.turtle'), N-Triples (type '.nt' or '.n-triples'), and N-Quads (type '.nt' or '.n-quads'). If INPUT does not have a file type, use the type specific input options below.
-* --input-trig=INPUT: Read RDF in TriG format from INPUT. The '--input-<type>' options take a parameter INPUT, which can be a real file, a pseudo file like /dev/stdint, or a URI. The content format should be of the specified type, e.g., for '--input-ttl' INPUT should contain TriG format input. Even if INPUT is a file with a specific type, the type is not considered when parsing the file.
+* --input-trig=INPUT: Read RDF in TriG format from INPUT. The '--input-<type>' options take a parameter INPUT, which can be a real file, a pseudo file like /dev/stdin, or a URI. Even if INPUT is a file with a specific type, the type is not considered when parsing the file.
 * --input-turtle=INPUT: Read RDF in Turtle format from INPUT.
 * --input-ttl=INPUT                   
 * --input-nq=INPUT: Read RDF in N-Quads format from INPUT.
@@ -30,8 +30,11 @@ Options are of form '-o', '-o PARAM', or '--option=PARAM'.
 # Output options:
 
 * --select-output=FILE: Write SELECT results to FILE. Output is based on the [file name suffix](https://github.com/aaltodsg/instans/wiki/RDF-file-formats).
+* --select-output-append=FILE: Append SELECT results to FILE. Output is based on the file name suffix.
 * --select-output-csv=OUTPUT: Write SELECT results as CSV to OUTPUT.
+* --select-output-srx=OUTPUT: Write SELECT results in SPARQL XML result set format to OUTPUT.
 * --construct-output=FILE: Write CONSTRUCT results to FILE. Output format is based on the file name suffix.
+* --construct-output-append=FILE: Append CONSTRUCT results to FILE. Output format is based on the file name suffix.
 * --construct-output-trig=OUTPUT: Write CONSTRUCT results as TriG to OUTPUT.
 * --construct-output-ttl=OUTPUT: Write CONSTRUCT results as Turtle to OUTPUT.
 * --construct-output-turtle=OUTPUT    
@@ -64,3 +67,4 @@ Options are of form '-o', '-o PARAM', or '--option=PARAM'.
 * --report=KINDS: The kinds of rules you want to get reported; a ':' separated list of  (select|construct|modify|all|rete-add|rete-remove|queue|rdf-operations|memoryN). Here memoryN means a string like 'memory100' having an integer after 'memory'. This means that the interval of reporting is 100 rounds of execution.
 * --prefix-encoding=BOOL: If true, use known prefixes when printing IRIs. If false (the default), print IRIs as such.
 * --time=FILE: Output timing information to FILE. Use '-' for standard output.
+* --print-prefix-encodings=BOOL: If true (the default), print prefix definitions, when outputting results and with prefix encoding is on.
