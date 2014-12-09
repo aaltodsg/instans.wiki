@@ -18,6 +18,21 @@ This test set goes through the issues reported in github and checks that the cor
 
 `$ make issue-tests`
 
+## CEP2SPARQL
+
+A set of queries implementing examples of all eight types of Event Processing Agents (EPA) listed in:
+
+_Etzion, O., Niblett, P., Luckham, D.: Event Processing in Action. Manning Publications (Jul 2010)_
+
+The solution is described in this paper:
+
+_Rinne, M.; Nuutila, E.: [Constructing Event Processing Systems of Layered and Heterogeneous Events with SPARQL](http://www.cs.hut.fi/~mjrinne/papers/odbase2014/Constructing%20Event%20Processing%20Systems%20of%20Layered%20and%20Heterogeneous%20Events%20with%20SPARQL%20%28annotated%20author%20copy%29.pdf)._
+_The 13th International Conference on Ontologies, DataBases, and Applications of Semantics (ODBASE 2014, 27-31 Oct, Amantea, Italy). 2014 Springer-Verlag_
+
+A [presentation](http://www.cs.hut.fi/~mjrinne/papers/odbase2014/Constructing%20Event%20Processing%20Systems%20with%20SPARQL.pdf) is also available.
+
+The complete set of queries together with the example result file can be found in "instans/tests/input/CEP2SPARQL". Instructions for execution in "[README.md](https://github.com/aaltodsg/instans/tree/master/tests/input/CEP2SPARQL)".
+
 ## Aggregate Library
 
 Some examples for computing aggregate values (sum, average, min, max) over time windows are available in directory "instans/tests/input/aggr-window". A test can be run by entering:
