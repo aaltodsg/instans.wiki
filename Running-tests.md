@@ -31,27 +31,11 @@ _The 13th International Conference on Ontologies, DataBases, and Applications of
 
 A [presentation](http://www.cs.hut.fi/~mjrinne/papers/odbase2014/Constructing%20Event%20Processing%20Systems%20with%20SPARQL.pdf) is also available.
 
-The complete set of queries together with the example result file can be found in "instans/tests/input/CEP2SPARQL". Instructions for execution in "[README.md](https://github.com/aaltodsg/instans/tree/master/tests/input/CEP2SPARQL)".
+Migrated to a [dedicated CEP2SPARQL repository](https://github.com/aaltodsg/instans-cep2sparql).
 
-## Aggregate Library
+## Aggregate Window Library
 
-Some examples for computing aggregate values (sum, average, min, max) over time windows are available in directory "instans/tests/input/aggr-window". A test can be run by entering:
-
-`$ ./aggr-test.sh`
-
-The related files are:
-
-* aggr-lib.rq: The SPARQL "library" to compute aggregates
-* ex_windef.ttl: Window parameters defined in a turtle file
-* ex_events.ttl: Some sample events for window trials (xsd:dateTime timestamp)
-* ex_int_events.ttl: Sample events with an integer timestamp
-* aggr-test.sh: The sample command line to run the example
-
-The library and parameters are documented in the aggr-lib.rq and ex_windef.ttl files. Not everything is practical to parametrize and therefore users are encouraged to directly modify an own copy of aggr-lib.rq e.g. to match more complex input event formats or to format the output as needed.
-
-Additionally the same folder contains a sample of using the SPARQL built-in AVERAGE aggregate for computing averages. The files are aggr-builtin.rq and aggr-builtin.ttl. The example can be executed with:
-
-`$ instans -r aggr-builtin.rq -t aggr-builtin.ttl`
+Migrated to a [dedicated windowlibrary repository](https://github.com/aaltodsg/instans-windowlibrary).
 
 ## Close Friends (a.k.a Friends Nearby)
 
