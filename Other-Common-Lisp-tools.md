@@ -10,28 +10,17 @@ Some configuration is needed. The following slime-related lines in your `~/.emac
 
 ------------ .emacs ---------- .emacs ------------
 
-(load "~/quicklisp/slime-helper.el") ; your quicklisp directory
-
-(add-to-list 'load-path "~/Dev/Lisp/Slime/")  ; your SLIME directory
-
-(add-to-list 'load-path "~/Dev/Lisp/Slime/contrib")  ; your SLIME directory
-
-(setq inferior-lisp-program "/usr/local/bin/sbcl") ; your Lisp system path
-
-(require 'slime)
-
-(require 'slime-autoloads)
-
-(slime-setup '(slime-fancy slime-asdf))
-
-(slime-setup '(slime-repl slime-editing-commands slime-scratch slime-asdf))
-
-(add-hook 'slime-mode-hook
-
+    (load "~/quicklisp/slime-helper.el") ; your quicklisp directory
+    (add-to-list 'load-path "~/Dev/Lisp/Slime/")  ; your SLIME directory
+    (add-to-list 'load-path "~/Dev/Lisp/Slime/contrib")  ; your SLIME directory
+    (setq inferior-lisp-program "/usr/local/bin/sbcl") ; your Lisp system path
+    (require 'slime)
+    (require 'slime-autoloads)
+    (slime-setup '(slime-fancy slime-asdf))
+    (slime-setup '(slime-repl slime-editing-commands slime-scratch slime-asdf))
+    (add-hook 'slime-mode-hook
           (lambda ()
-
               (unless (slime-connected-p)
-
                 (save-excursion (slime)))))
 
 -----end-lisp-----
