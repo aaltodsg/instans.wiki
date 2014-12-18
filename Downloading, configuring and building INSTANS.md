@@ -1,12 +1,12 @@
-1. Clone the repository from github.
+1) Clone the repository from github.
 
 `git clone https://github.com/aaltodsg/instans.git`
 
-2. Change to directory `instans`
+2) Change to directory `instans`
 
 `$ cd instans`
 
-3. Run the configuration and build script (current lisp-users, heed the warning below!)
+3) Run the configuration and build script (current lisp-users, heed the warning below!)
 
 `$ ./configure --clean`  for Mac OS X
 
@@ -30,3 +30,13 @@ Options:
 `$ ./configure --clean`
 
 Re-compiles everything, i.e. cleans any previous installations of INSTANS. _WARNING: The --clean option also re-installs quicklisp, removing e.g. quicklisp-slime-helper in the process. Use with caution, if you already have a custom installation and like your settings!_
+
+4) Set the environment variable $INSTANS_HOME to point to the INSTANS home directory
+
+_This is not a strict requirement, but all of our example queries assume that instans can be run with "$INSTANS_HOME/bin/instans", so it is highly recommended._
+
+In OS X add the following line to a file named either ".profile" or ".bash_profile" in your home ("~") directory:
+
+`export INSTANS_HOME=/Users/where-ever-you-cloned-this-git/instans`
+
+
