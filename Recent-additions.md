@@ -1,3 +1,10 @@
+## Extension functions
+
+[Documentation](https://github.com/aaltodsg/instans/wiki/Extension-functions) added 31.3.2015. Currently three functions available:
+* Datetime conversion into seconds
+* Square root
+* Exponent (x to the power of y)
+
 ## Append and "print-prefix-encodings" command line options
 
 The following command line options were added to the documentation 3.12.2014:
