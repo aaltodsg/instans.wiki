@@ -1,6 +1,6 @@
 In stream processors based on time windows and stream-to-relation operators memory management for the end user is pretty simple: Once queries over a window have been processed, the data of the window is deleted by the platform. Not so simple in forward-chaining rule processors such as Rete: Any data that comes in, stays by default in the Rete until deleted. The bonus is that it is possible to compare very old and very new elements in the stream - independent of any time windows. The downside is that memory management is largely left to the user.
 
-[Command line parameters](https://github.com/aaltodsg/instans/wiki/Using-INSTANS-from-the-Command-Line) can be used to select, whether incoming data should be deleted automatically after it has been processed by all the queries referencing that data.
+[Command line parameters](https://github.com/aaltodsg/instans/wiki/RDF-operations) can be used to select, whether incoming data should be deleted automatically after it has been processed by all the queries referencing that data.
 
 For intermediate data generated in the queries, one approach is to use the following type of rule:
 
