@@ -5,17 +5,17 @@ In stream processors based on time windows and stream-to-relation operators memo
 For intermediate data generated in the queries, one approach is to use the following type of rule:
 
     DELETE {
-      GRAPH <http://processed_input> {
+      GRAPH <processed_input> {
         ?event1 a ep:EventObject ;
                 :hasWindowTime ?windowTime1
       }
     }
     WHERE {
-      GRAPH <http://processed_input> {
+      GRAPH <processed_input> {
         ?event1 a ep:EventObject ;
                 :hasWindowTime ?windowTime1
       }
-      FILTER EXISTS { GRAPH <http://processed_input> {
+      FILTER EXISTS { GRAPH <processed_input> {
         ?event2 a ep:EventObject ;
                 :hasWindowTime ?windowTime2 .
         FILTER (?windowTime1 < ?windowTime2)
