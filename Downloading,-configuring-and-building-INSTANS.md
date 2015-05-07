@@ -29,13 +29,15 @@ Options:
 
 `$ ./configure --clean`
 
-Re-compiles everything, i.e. cleans any previous installations of INSTANS. _WARNING: The --clean option also re-installs quicklisp, removing e.g. quicklisp-slime-helper in the process. Use with caution, if you already have a custom installation and like your settings!_
+Re-compiles everything, i.e. cleans any previous installations of INSTANS.
 
-4) Set the environment variable $INSTANS_HOME to point to the INSTANS home directory
+_WARNING: The --clean option also re-installs quicklisp, removing e.g. quicklisp-slime-helper in the process. Use with caution, if you already have a custom installation and like your settings!_
 
-_This is not a strict requirement, but all of our example queries assume that instans can be run with "$INSTANS_HOME/bin/instans", so it is highly recommended._
+4) Set the environment variable `$INSTANS_HOME` to point to the `instans` home directory
 
-In OS X add the following line to a file named either ".profile" or ".bash_profile" in your home ("~") directory:
+_(This is not a strict requirement, but all of our example scripts assume that instans can be run with `$INSTANS_HOME/bin/instans`, so it is highly recommended.)_
+
+To set the environment variable in OS X add the following line to a file named either `.profile` or `.bash_profile` in your home (`~`) directory:
 
 `export INSTANS_HOME=/Users/where-ever-you-cloned-this-git/instans`
 
