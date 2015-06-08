@@ -1,12 +1,19 @@
-1) Clone the repository from github.
+1) Clone the repository from github:
 
-`git clone https://github.com/aaltodsg/instans.git`
+`$ git clone https://github.com/aaltodsg/instans.git`
 
-2) Change to directory `instans`
+2) Change to directory `instans`:
 
 `$ cd instans`
 
-3) Run the configuration and build script (current lisp-users, heed the warning below!)
+3) Run the configuration and build script
+
+**Note 8.6.2015: Moving into a new build script due to heap size and compatibility issues with sbcl!! Current MAC installation sequence is:**
+
+    $ ./configure
+    $ make
+
+**The rest of this step requires updating. Step 4 below is valid!!!**
 
 `$ ./configure --clean`  for Mac OS X
 
@@ -40,5 +47,3 @@ _(This is not a strict requirement, but all of our example scripts assume that i
 To set the environment variable in OS X add the following line to a file named either `.profile` or `.bash_profile` in your home (`~`) directory:
 
 `export INSTANS_HOME=/Users/where-ever-you-cloned-this-git/instans`
-
-
