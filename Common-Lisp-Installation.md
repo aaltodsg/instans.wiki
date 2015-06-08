@@ -32,7 +32,11 @@ This line should return: ("ASDF"). Make sure it is the latest version by using a
 
 `* (asdf:load-system :asdf)`
 
-Should return: `T`. SBCL can now be exited with `(quit)` 
+Should return: `T`. If the above fails (asdf wasn't included afterall), first install quicklisp (see below) and use it to load asdf:
+
+    * (ql:quickload "asdf")
+
+SBCL can now be exited with `(quit)` 
 
 [Quicklisp](http://www.quicklisp.org/): A truly excellent library manager, must-have also for other reasons than INSTANS. Installation instructions are [here](http://www.quicklisp.org/beta/#installation), but if you don't have it yet, the configuration script below will install it.
 
