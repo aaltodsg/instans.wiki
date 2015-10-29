@@ -40,4 +40,12 @@ SBCL can now be exited with `(quit)`
 
 [Quicklisp](http://www.quicklisp.org/): A truly excellent library manager, must-have also for other reasons than INSTANS. Installation instructions are [here](http://www.quicklisp.org/beta/#installation), but if you don't have it yet, the configuration script below will install it.
 
+### Ubuntu
+
+For Ubuntu, the following dependencies are required:
+
+```bash
+sudo apt-get install curl buildapp
+```
+
 When SBCL and ASDF are ok, you are ready to proceed to [downloading, configuring and building INSTANS](https://github.com/aaltodsg/instans/wiki/Downloading,-configuring-and-building-INSTANS).
