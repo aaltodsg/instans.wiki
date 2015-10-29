@@ -2,13 +2,19 @@ _Note: In OS X everything else except SBCL is currently installed - if needed - 
 
 [Steel Bank Common Lisp](http://www.sbcl.org/): We are currently using v. 1.1.16, but v. 1.1.12 and higher are expected to work.
 
-_Mac OS X:_ SBCL is available on [Brew](http://brew.sh/). Once Brew is installed, SBCL can be installed from the shell with:
+### SBCL
+
+#### Mac OS X
+
+SBCL is available on [Brew](http://brew.sh/). Once Brew is installed, SBCL can be installed from the shell with:
 
 `$ brew install sbcl`
 
 Brew is highly recommended for keeping up-to-date with future SBCL releases!
 
-_Linux:_ Ubuntu has sbcl included by default. Ubuntu 12.04 has v. 1.0.55.0.debian, i.e. too old for INSTANS. Ubuntu 14.04 has 1.1.14.debian, which is fine. The version can be checked with:
+#### Linux
+
+Some Ubuntu distributions has sbcl included by default. Ubuntu 12.04 has v. 1.0.55.0.debian, i.e. too old for INSTANS. Ubuntu 14.04 has 1.1.14.debian, which is fine. The version can be checked with:
 
 `$ sbcl --version`    (If you do accidentally start sbcl, `(quit)` exits)
 
@@ -18,34 +24,52 @@ Upgrading the sbcl can be done with apt-get. After checking that your package li
 
 (Note: This will overwrite an older sbcl version - if you need both, please make the necessary arrangements.)
 
-[ASDF](http://common-lisp.net/project/asdf/): Included in the latest SBCL:s, e.g. in the brew-installation for OS X explained above. If using another platform you may need to install it separately.
+Latest Ubuntu distributions do not have SBCL by default. To install SBCL and the required dependencies, use:
 
-_Linux:_ ASDF is a separate module in the sbcl debian (e.g. Ubuntu) versions. To activate ASDF, start SBCL with
+```bash
+sudo apt-get install sbcl curl buildapp
+```
 
-`$ sbcl`
+### ASDF
+
+[ASDF](http://common-lisp.net/project/asdf/): Included in the latest SBCLs, e.g. in the brew-installation for OS X explained above. If using another platform you may need to install it separately.
+
+#### Linux
+
+ASDF is a separate module in the sbcl debian (e.g. Ubuntu) versions. To activate ASDF, start SBCL with
+
+```bash
+$ sbcl
+```
 
 Then load the module with:
 
-`* (require "asdf")`
+```
+* (require "asdf")
+```
 
 This line should return: ("ASDF"). Make sure it is the latest version by using asdf to load itself:
 
-`* (asdf:load-system :asdf)`
+```
+* (asdf:load-system :asdf)
+```
 
 Should return: `T`. If the above fails (asdf wasn't included afterall), first install quicklisp (see below) and use it to load asdf:
 
-    * (ql:quickload "asdf")
+```
+* (ql:quickload "asdf")
+```
 
-SBCL can now be exited with `(quit)` 
+SBCL can now be exited with
+
+```
+* (quit)
+```
+
+### QuickLisp
 
 [Quicklisp](http://www.quicklisp.org/): A truly excellent library manager, must-have also for other reasons than INSTANS. Installation instructions are [here](http://www.quicklisp.org/beta/#installation), but if you don't have it yet, the configuration script below will install it.
 
-### Ubuntu
-
-For Ubuntu, the following dependencies are required:
-
-```bash
-sudo apt-get install curl buildapp
-```
+### Next steps
 
 When SBCL and ASDF are ok, you are ready to proceed to [downloading, configuring and building INSTANS](https://github.com/aaltodsg/instans/wiki/Downloading,-configuring-and-building-INSTANS).
