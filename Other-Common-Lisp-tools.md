@@ -8,6 +8,7 @@ If you have any plans for developing in Common Lisp, three other components are 
 
 Some configuration is needed. The following slime-related lines in your `~/.emacs` file do the trick:
 
+```
 ------------ .emacs ---------- .emacs ------------
 
     (load "~/quicklisp/slime-helper.el") ; your quicklisp directory
@@ -24,3 +25,4 @@ Some configuration is needed. The following slime-related lines in your `~/.emac
                 (save-excursion (slime)))))
 
 -----end-lisp-----
+```
