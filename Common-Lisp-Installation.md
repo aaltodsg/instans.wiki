@@ -1,8 +1,8 @@
 _Note: In OS X everything else except SBCL is currently installed - if needed - with the configure script explained below, so the other components are only listed here for reference._ 
 
-[Steel Bank Common Lisp](http://www.sbcl.org/): We are currently using v. 1.1.16, but v. 1.1.12 and higher are expected to work.
-
 ### SBCL
+
+[Steel Bank Common Lisp](http://www.sbcl.org/): We are currently using v. 1.1.16, but v. 1.1.12 and higher are expected to work.
 
 #### Mac OS X
 
