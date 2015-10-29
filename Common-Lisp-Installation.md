@@ -74,7 +74,7 @@ SBCL can now be exited with
 * (quit)
 ```
 
-### QuickLisp
+### Quicklisp
 
 [Quicklisp](http://www.quicklisp.org/): A truly excellent library manager, must-have also for other reasons than INSTANS. Installation instructions are [here](http://www.quicklisp.org/beta/#installation), but if you don't have it yet, the configuration script below will install it.
 
