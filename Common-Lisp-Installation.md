@@ -38,7 +38,14 @@ Latest Ubuntu distributions do not have SBCL by default. To install SBCL and the
 $ sudo apt-get install sbcl curl
 ```
 
-Install buildapp from <http://www.xach.com/lisp/buildapp/>
+Install buildapp from <http://www.xach.com/lisp/buildapp/>. For example, use the following sequence:
+ 
+```bash
+wget http://www.xach.com/lisp/buildapp.tgz
+tar xf buildapp.tgz
+cd buildapp-1.5.5
+sudo make DESTDIR=/usr install
+```
 
 ### ASDF
 
