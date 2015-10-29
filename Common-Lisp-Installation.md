@@ -35,8 +35,10 @@ $ sudo apt-get upgrade sbcl
 Latest Ubuntu distributions do not have SBCL by default. To install SBCL and the required dependencies, use:
 
 ```bash
-$ sudo apt-get install sbcl curl buildapp
+$ sudo apt-get install sbcl curl
 ```
+
+Install buildapp from <http://www.xach.com/lisp/buildapp/>
 
 ### ASDF
 
