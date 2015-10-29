@@ -8,7 +8,9 @@ _Note: In OS X everything else except SBCL is currently installed - if needed - 
 
 SBCL is available on [Brew](http://brew.sh/). Once Brew is installed, SBCL can be installed from the shell with:
 
-`$ brew install sbcl`
+```bash
+$ brew install sbcl
+```
 
 Brew is highly recommended for keeping up-to-date with future SBCL releases!
 
@@ -16,18 +18,24 @@ Brew is highly recommended for keeping up-to-date with future SBCL releases!
 
 Some Ubuntu distributions has sbcl included by default. Ubuntu 12.04 has v. 1.0.55.0.debian, i.e. too old for INSTANS. Ubuntu 14.04 has 1.1.14.debian, which is fine. The version can be checked with:
 
-`$ sbcl --version`    (If you do accidentally start sbcl, `(quit)` exits)
+```
+$ sbcl --version
+```
+
+(If you do accidentally start sbcl, `(quit)` exits)
 
 Upgrading the sbcl can be done with apt-get. After checking that your package list is up-to-date (`sudo apt-get update`) upgrade with:
 
-`$ sudo apt-get upgrade sbcl`
+```bash
+$ sudo apt-get upgrade sbcl
+```
 
 (Note: This will overwrite an older sbcl version - if you need both, please make the necessary arrangements.)
 
 Latest Ubuntu distributions do not have SBCL by default. To install SBCL and the required dependencies, use:
 
 ```bash
-sudo apt-get install sbcl curl buildapp
+$ sudo apt-get install sbcl curl buildapp
 ```
 
 ### ASDF
