@@ -17,7 +17,7 @@
 
 `$ ./configure --clean`  for Mac OS X
 
-`$ ./configure_linux --clean`  for Linux (checked with Ubuntu)
+`$ ./configure_linux --clean`  for Linux (Checked with Ubuntu. This also requires cURL: `sudo apt-get install curl`.)
 
 It initializes the system:
 * Checks that your Lisp configuration is suitable for INSTANS
