@@ -32,15 +32,7 @@ $ sudo apt-get upgrade sbcl
 
 (Note: This will overwrite an older sbcl version - if you need both, please make the necessary arrangements.)
 
-Install buildapp from <http://www.xach.com/lisp/buildapp/>.
-
-This also required cURL:
- 
-```bash
-$ sudo apt-get install curl
-```
-
-For example, use the following sequence:
+Install buildapp from <http://www.xach.com/lisp/buildapp/>. For example, use the following sequence:
 
 ```bash
 wget http://www.xach.com/lisp/buildapp.tgz
