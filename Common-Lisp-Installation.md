@@ -16,7 +16,7 @@ Brew is highly recommended for keeping up-to-date with future SBCL releases!
 
 #### Linux
 
-Some Ubuntu distributions has sbcl included by default. Ubuntu 12.04 has v. 1.0.55.0.debian, i.e. too old for INSTANS. Ubuntu 14.04 has 1.1.14.debian, which is fine. The version can be checked with:
+Some Ubuntu distributions has sbcl included by default. Ubuntu 12.04 has v. 1.0.55.0.debian, i.e. too old for INSTANS. The version can be checked with:
 
 ```
 $ sbcl --version
