@@ -32,14 +32,16 @@ $ sudo apt-get upgrade sbcl
 
 (Note: This will overwrite an older sbcl version - if you need both, please make the necessary arrangements.)
 
-Latest Ubuntu distributions do not have SBCL by default. To install SBCL and the required dependencies, use:
+Install buildapp from <http://www.xach.com/lisp/buildapp/>.
 
+This also required cURL:
+ 
 ```bash
-$ sudo apt-get install sbcl curl
+$ sudo apt-get install curl
 ```
 
-Install buildapp from <http://www.xach.com/lisp/buildapp/>. For example, use the following sequence:
- 
+For example, use the following sequence:
+
 ```bash
 wget http://www.xach.com/lisp/buildapp.tgz
 tar xf buildapp.tgz
