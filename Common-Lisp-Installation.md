@@ -37,7 +37,7 @@ Install buildapp from <http://www.xach.com/lisp/buildapp/>. For example, use the
 ```bash
 wget http://www.xach.com/lisp/buildapp.tgz
 tar xf buildapp.tgz
-cd buildapp-1.5.5
+cd buildapp-*
 sudo make DESTDIR=/usr install
 ```
 
@@ -59,7 +59,7 @@ Then load the module with:
 * (require "asdf")
 ```
 
-This line should return: ("ASDF"). Make sure it is the latest version by using asdf to load itself:
+This line should return something like `("ASDF")` or `("ASDF" "asdf" "UIOP" "uiop")`. Make sure it is the latest version by using `asdf` to load itself:
 
 ```
 * (asdf:load-system :asdf)
